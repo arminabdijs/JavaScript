@@ -7,8 +7,8 @@ console.log(num); */
 
 /* NaN = 12;
 undefined = 13; */
-
-/* console.log(010 + 020); //Octal
+ 
+/* console.log(010 + 020); //Octal 8 bit
 console.log(0o10 + 0o20); */
 
 /* let username = 'Armin';
