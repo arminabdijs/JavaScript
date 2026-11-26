@@ -1,0 +1,36 @@
+[{
+  "_id": {
+    "$oid": "6b07f0212cf84acd494df9c5"
+  },
+  "name": "amin",
+  "family": "saeedi",
+  "age": 22,
+  "city": "Tbz"
+},
+{
+  "_id": {
+    "$oid": "6b07f0502cf84acd494df9c6"
+  },
+  "name": "ali",
+  "family": "hoseyni",
+  "age": 22,
+  "city": "teh"
+},
+{
+  "_id": {
+    "$oid": "6b07f0a12cf84acd494df9c7"
+  },
+  "name": "armin",
+  "family": "abdi",
+  "age": 24,
+  "city": "jav"
+},
+{
+  "_id": {
+    "$oid": "6b07f0bd2cf84acd494df9c8"
+  },
+  "name": "qadir",
+  "family": "mohammadi",
+  "age": 35,
+  "city": "rava"
+}]
