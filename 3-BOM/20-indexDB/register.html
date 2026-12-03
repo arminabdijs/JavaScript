@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f5f1" />
+
+    <title>User Management | Registration</title>
+
+    <link rel="stylesheet" href="./css/style.css" />
+
+    <script src="./js/register-steps.js" defer></script>
+  </head>
+
+  <body>
+    <div class="app-shell">
+
+      <header class="page-header">
+        <div class="brand">
+          <div class="brand-mark">AB</div>
+
+          <div class="brand-copy">
+            <span class="eyebrow">USER MANAGEMENT</span>
+
+            <h1>Create your account</h1>
+
+            <p>Set up your profile in two simple steps.</p>
+          </div>
+        </div>
+
+        <div class="header-status">
+          <span class="status-dot"></span>
+          <span>Registration workspace</span>
+        </div>
+      </header>
+
+      <main class="workspace">
+        <section class="registration-panel">
+          <div class="registration-heading">
+            <div>
+              <span class="section-label">REGISTRATION</span>
+              <h2>Let's get started</h2>
+            </div>
+
+            <div class="step-counter" id="stepCounter">01 <span>/ 02</span></div>
+          </div>
+
+          <div class="progress-section">
+            <div class="progress-track">
+              <span id="progressBar"></span>
+            </div>
+
+            <div class="progress-labels">
+              <span id="labelAccount" class="current"> Account information </span>
+
+              <span id="labelDetails"> Personal details </span>
+            </div>
+          </div>
+
+          <form id="registerForm" novalidate>
+            <div class="card-deck" id="cardDeck">
+
+
+              <section class="wizard-card is-active" id="accountCard" aria-hidden="false">
+                <div class="card-content">
+                  <div class="card-top">
+                    <div class="card-number">01</div>
+
+                    <span class="card-category"> ACCOUNT SETUP </span>
+                  </div>
+
+                  <div class="card-heading">
+                    <h3 tabindex="-1">Start with the basics.</h3>
+
+                    <p>Create your account credentials to continue.</p>
+                  </div>
+
+                  <div class="fields">
+                    <div class="field">
+                      <label for="name"> First name </label>
+
+                      <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your first name"
+                        autocomplete="given-name"
+                        required />
+                    </div>
+
+                    <div class="field">
+                      <label for="email"> Email address </label>
+
+                      <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="you@example.com"
+                        autocomplete="email"
+                        required />
+                    </div>
+
+                    <div class="field">
+                      <label for="password"> Password </label>
+
+                      <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="At least 6 characters"
+                        autocomplete="new-password"
+                        minlength="6"
+                        required />
+
+                      <span class="field-hint"> Use at least 6 characters. </span>
+                    </div>
+                  </div>
+
+                  <div class="card-bottom">
+                    <span class="card-note"> STEP 01 — 02 </span>
+
+                    <button type="button" class="primary-button" id="nextButton">
+                      <span class="button-label">Continue</span>
+                      <span class="button-icon">↗</span>
+                    </button>
+                  </div>
+                </div>
+              </section>
+
+
+
+              <section class="wizard-card is-behind" id="detailsCard" aria-hidden="true" inert>
+                <div class="card-content">
+                  <div class="card-top">
+                    <div class="card-number">02</div>
+
+                    <span class="card-category"> PERSONAL DETAILS </span>
+                  </div>
+
+                  <div class="card-heading">
+                    <h3 tabindex="-1">Almost there.</h3>
+
+                    <p>Add a few details to complete your profile.</p>
+                  </div>
+
+                  <div class="fields">
+                    <div class="field">
+                      <label for="family"> Last name </label>
+
+                      <input
+                        type="text"
+                        id="family"
+                        name="family"
+                        placeholder="Enter your last name"
+                        autocomplete="family-name"
+                        required />
+                    </div>
+
+                    <div class="field">
+                      <label for="age"> Age </label>
+
+                      <input
+                        type="number"
+                        id="age"
+                        name="age"
+                        placeholder="Enter your age"
+                        min="1"
+                        max="120"
+                        required />
+                    </div>
+
+                    <div class="field">
+                      <label for="city"> City </label>
+
+                      <input
+                        type="text"
+                        id="city"
+                        name="city"
+                        placeholder="Enter your city"
+                        autocomplete="address-level2"
+                        required />
+                    </div>
+                  </div>
+
+                  <div class="card-bottom">
+                    <button type="button" class="back-button" id="backButton">
+                      <span class="button-icon">←</span>
+                      <span>Back</span>
+                    </button>
+
+                    <button type="submit" class="primary-button" id="submitButton">
+                      <span class="button-label"> Create account </span>
+
+                      <span class="button-icon">✓</span>
+                    </button>
+                  </div>
+                </div>
+              </section>
+            </div>
+
+            <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+          </form>
+
+          <div class="login-link">
+            Already have an account?
+            <a href="login.html">Log in</a>
+          </div>
+        </section>
+
+        <section class="users-panel">
+          <div class="users-heading">
+            <div>
+              <span class="section-label">DIRECTORY</span>
+
+              <h2>Users list</h2>
+
+              <p>Overview of registered users.</p>
+            </div>
+
+            <div class="users-count" id="usersCount">01</div>
+          </div>
+
+          <div class="table-wrap">
+            <table class="users-table" id="usersTable">
+              <thead>
+                <tr>
+                  <th scope="col">ID</th>
+                  <th scope="col">Name</th>
+                  <th scope="col">Family</th>
+                  <th scope="col">Age</th>
+                  <th scope="col">City</th>
+                </tr>
+              </thead>
+
+              <tbody id="usersBody"></tbody>
+            </table>
+
+            <div class="empty-state" id="emptyState" hidden>No users have been registered yet.</div>
+          </div>
+
+          <div class="directory-footer">
+            <span class="directory-indicator"></span>
+
+            <span>USER DIRECTORY</span>
+
+            <span class="directory-count" id="directoryCount"> 01 RECORD </span>
+          </div>
+        </section>
+      </main>
+
+      <footer class="page-footer">
+        <span>USER MANAGEMENT</span>
+
+        <span>© 2026</span>
+      </footer>
+    </div>
+  </body>
+</html>
